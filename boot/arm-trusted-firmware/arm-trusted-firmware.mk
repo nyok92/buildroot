@@ -22,6 +22,7 @@ else
 # Handle stable official ATF versions
 ARM_TRUSTED_FIRMWARE_SITE = https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git
 ARM_TRUSTED_FIRMWARE_SITE_METHOD = git
+ARM_TRUSTED_FIRMWARE_GIT_SUBMODULES = YES
 endif
 
 ARM_TRUSTED_FIRMWARE_LICENSE = BSD-3-Clause
